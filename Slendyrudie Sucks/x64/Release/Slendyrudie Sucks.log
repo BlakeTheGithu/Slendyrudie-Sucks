@@ -1,0 +1,22 @@
+﻿  main.cpp
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(176,7): warning C4552: '<': result of expression not used
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(186,10): warning C4552: '<': result of expression not used
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(191,10): warning C4552: '<': result of expression not used
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(292,10): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(293,39): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(293,20): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(313,53): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(387,76): warning C4244: '=': conversion from 'double' to 'char', possible loss of data
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(415,72): warning C4244: '=': conversion from 'unsigned long' to 'char', possible loss of data
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(485,53): warning C4244: '=': conversion from 'unsigned long' to 'char', possible loss of data
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(524,24): warning C4129: 'Y': unrecognized character escape sequence
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(524,24): warning C4129: 'I': unrecognized character escape sequence
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(530,25): warning C4129: 'Y': unrecognized character escape sequence
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(530,25): warning C4129: 'I': unrecognized character escape sequence
+C:\Users\jerem\source\repos\Slendyrudie Sucks\Slendyrudie Sucks\main.cpp(530,25): warning C4129: 'N': unrecognized character escape sequence
+  Generating code
+  2 of 24 functions ( 8.3%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  Slendyrudie Sucks.vcxproj -> C:\Users\jerem\source\repos\Slendyrudie Sucks\x64\Release\Slendyrudie Sucks.exe
